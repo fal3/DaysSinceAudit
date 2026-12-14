@@ -50,3 +50,7 @@ sqlite3 -readonly "${AUDIT_STATE_PATH:-src/audit-state.sqlite3}" \
 ```
 
 The tests replace the HTTP transport and use temporary databases. They cover both time changes, restarts, overlapping workers, an interrupted request, error handling and previews.
+
+## License
+
+[MIT](LICENSE) © 2025–2026 Alex Fallah
